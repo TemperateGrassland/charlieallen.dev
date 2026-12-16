@@ -2,19 +2,19 @@ import Link from "next/link";
 
 const chapters = [
   {
-    period: "Amazon Alexa · 4 years",
-    title: "I learned to build at scale.",
-    body: "I started with a four-year apprenticeship inside Amazon’s Alexa AI organisation. I worked on software used by millions of people every day, where a small mistake reaches a very large audience. It taught me how production systems are really built — and how much care it takes to keep them dependable.",
+    period: "Amazon Alexa AI",
+    title: "I learned to build AI systems at scale.",
+    body: "I worked on Named Entity Recognition software used by millions of Alexa users every day, where a small mistake reaches a very large audience. It taught me how production systems are really built — and how much care it takes to keep them dependable.",
   },
   {
-    period: "Darktrace · 2 years",
-    title: "I learned to build it properly.",
-    body: "I then spent two years in cybersecurity at Darktrace. Thinking like an attacker changes how you build: you design for the edge cases, assume things will go wrong, and earn trust through rigour rather than hope. That mindset is now part of everything I ship.",
+    period: "Darktrace",
+    title: "I built secure platforms.",
+    body: "Thinking like an attacker changes how you build: you design for the edge cases, assume things will go wrong, and earn trust through rigour rather than hope. That mindset is now part of everything I ship.",
   },
   {
-    period: "Now · Independent",
-    title: "I build and ship my own software.",
-    body: "Today I build software end to end — from the first conversation to a product running in the real world. I’ve learned what it takes to launch something people actually use, not just write the code. That’s the standard I bring to building for other people.",
+    period: "AI Consultant",
+    title: "I build and ship software.",
+    body: "Now I build software end to end — from the first conversation to a product running in the real world. I’ve learned what it takes to launch something people actually use, not just write the code. That’s the standard I bring to building for other people.",
   },
 ];
 

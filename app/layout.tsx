@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     "product engineer freelance",
   ],
   openGraph: {
-    title: "Charlie Allen | Freelance Software Engineer",
+    title: "Charlie Allen | AI Consultant",
     description:
-      "Four years building AI at Amazon Alexa, two years in cybersecurity at Darktrace. Now I build software people can rely on.",
+      "AI consultant that delivers production quality software for businesses. With over seven years experience of building software for big tech across AI and cybersecurity, I deliver software that is built to consistently deliver value to your business. Fill out a scoping request or reach out for a chat on how I can help you take the next step in your AI journey.",
     url: "https://charlieallen.dev",
     siteName: "Charlie Allen",
     type: "website",

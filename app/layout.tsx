@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Charlie Allen",
   },
   description:
-    "Freelance software engineer. Four years building AI at Amazon Alexa, two years in cybersecurity at Darktrace, now building and shipping software for the people who need it.",
+    "AI consultant that delivers production quality software for businesses. With over seven years experience of building software for big tech across AI and cybersecurity, I deliver software that is built to consistently deliver value to your business. Fill out a scoping request or reach out for a chat on how I can help you take the next step in your AI journey.",
   keywords: [
     "freelance software engineer UK",
     "software engineer for hire",

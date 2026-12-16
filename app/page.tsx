@@ -35,7 +35,7 @@ export default function Home() {
         </div>
 
         <h1 className="mt-8 text-4xl font-semibold leading-[1.1] tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-5xl md:text-6xl">
-          I build software people can rely on.
+          AI systems that hold up with real use.
         </h1>
 
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">

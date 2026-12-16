@@ -51,25 +51,6 @@ export default function About() {
             </section>
           ))}
         </div>
-
-        <div className="mt-24 border-t border-zinc-200 pt-16 dark:border-zinc-900">
-          <h2 className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-500">
-            Tools I work with
-          </h2>
-          <div className="mt-8 grid gap-10 sm:grid-cols-2">
-            {skills.map((group) => (
-              <div key={group.category}>
-                <h3 className="text-base font-semibold text-zinc-900 dark:text-zinc-50">
-                  {group.category}
-                </h3>
-                <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                  {group.items.join(", ")}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-
         <div className="mt-24 border-t border-zinc-200 pt-16 dark:border-zinc-900">
           <h2 className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
             Let’s build something.

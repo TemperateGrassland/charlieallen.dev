@@ -1,20 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 
-const chapters = [
-  {
-    label: "Amazon Alexa",
-    detail: "Four years building AI software trusted by millions.",
-  },
-  {
-    label: "Darktrace",
-    detail: "Two years in cybersecurity, where reliability isn’t optional.",
-  },
-  {
-    label: "Independent",
-    detail: "Now building and shipping software end to end.",
-  },
-];
 
 export default function Home() {
   return (
@@ -56,21 +42,6 @@ export default function Home() {
           >
             Read my story →
           </Link>
-        </div>
-      </div>
-
-      <div className="border-t border-zinc-200 dark:border-zinc-900">
-        <div className="mx-auto grid max-w-3xl gap-px px-6 py-16 sm:grid-cols-3">
-          {chapters.map((chapter) => (
-            <div key={chapter.label} className="sm:px-6 sm:first:pl-0">
-              <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-50">
-                {chapter.label}
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">
-                {chapter.detail}
-              </p>
-            </div>
-          ))}
         </div>
       </div>
     </div>

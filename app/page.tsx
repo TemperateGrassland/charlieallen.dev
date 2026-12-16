@@ -39,9 +39,8 @@ export default function Home() {
         </h1>
 
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-          Four years building AI at Amazon Alexa. Two years in cybersecurity at
-          Darktrace. Now I bring that same standard to building products for the
-          people who need them.
+          I'm an engineer who builds and runs AI tools for organisations where mistakes matter.
+          I've worked on Alexa AI at Amazon & cybersecurity + platform engineering at Darktrace.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">

@@ -28,14 +28,14 @@ export default function Home() {
           <p className="text-xl leading-relaxed text-zinc-700 dark:text-zinc-300">
             AI consultant delivering production-quality software for businesses.
           </p>
-          <p className="text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
+          <p className="text-xl leading-relaxed text-zinc-700 dark:text-zinc-300">
             With over seven years&rsquo; experience building software for big tech
             across AI and cybersecurity, I deliver software built to consistently add
             value to your business.
           </p>
         </div>
 
-        <p className="mt-10 max-w-2xl text-base leading-relaxed text-zinc-500 dark:text-zinc-500">
+        <p className="mt-10 max-w-2xl text-xl leading-relaxed text-zinc-700 dark:text-zinc-300">
           Fill out a scoping request or reach out for a chat about how I can help you
           take the next step in your AI journey.
         </p>

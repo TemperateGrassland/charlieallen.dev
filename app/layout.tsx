@@ -6,23 +6,23 @@ import Footer from "./components/Footer";
 export const metadata: Metadata = {
   metadataBase: new URL("https://charlieallen.dev"),
   title: {
-    default: "Charlie Allen | Freelance Software Engineer",
+    default: "Charlie Allen | AI Consultant",
     template: "%s | Charlie Allen",
   },
   description:
-    "AI consultant that delivers production quality software for businesses. With over seven years experience of building software for big tech across AI and cybersecurity, I deliver software that is built to consistently deliver value to your business. Fill out a scoping request or reach out for a chat on how I can help you take the next step in your AI journey.",
+    "I help small businesses, start-ups and contractors build AI safely. No enterprise price tag, no corporate waffle. Review, Plan, Build and Deploy, run from a shipping container in Norwich.",
   keywords: [
-    "freelance software engineer UK",
-    "software engineer for hire",
-    "full-stack developer UK",
-    "web application developer",
-    "build software for my business",
-    "product engineer freelance",
+    "AI consultant UK",
+    "AI consultant for small business",
+    "safe AI adoption",
+    "local AI deployment",
+    "AI automation for business",
+    "on-premise AI Norwich",
   ],
   openGraph: {
     title: "Charlie Allen | AI Consultant",
     description:
-      "AI consultant that delivers production quality software for businesses. With over seven years experience of building software for big tech across AI and cybersecurity, I deliver software that is built to consistently deliver value to your business. Fill out a scoping request or reach out for a chat on how I can help you take the next step in your AI journey.",
+      "I help small businesses, start-ups and contractors build AI safely. No enterprise price tag, no corporate waffle.",
     url: "https://charlieallen.dev",
     siteName: "Charlie Allen",
     type: "website",

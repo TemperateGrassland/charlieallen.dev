@@ -76,9 +76,9 @@ export default function Home() {
         />
         <div className="mx-auto max-w-[1200px] px-6 pt-11 pb-[clamp(110px,17vw,240px)] text-center">
           <h1 className="mx-auto max-w-[1020px] font-serif [text-shadow:0_2px_24px_rgba(12,22,38,0.55)] text-[clamp(42px,6.2vw,80px)] leading-[1.04] text-balance">
-            Your team’s using AI.{" "}
+            Building and shipping AI{" "}
             <br className="hidden sm:inline" />
-            Let’s make it work.
+            {/* Let’s make it work. */}
           </h1>
           <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance [text-shadow:0_1px_14px_rgba(12,22,38,0.7)]">
             I’m Charlie, an AI consultant for small businesses.

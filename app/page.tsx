@@ -1,8 +1,8 @@
 import Link from "next/link";
-import Image from "next/image";
 import { BOOKING_URL } from "./lib/site";
 import ProblemPicker, { type Problem } from "./components/ProblemPicker";
 import ProofSection from "./components/ProofSection";
+import ProfileVideo from "./components/ProfileVideo";
 
 const problems: Problem[] = [
   {
@@ -134,13 +134,7 @@ export default function Home() {
       {/* Who's in the container? */}
       <section className="bg-lilac">
         <div className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-16 gap-y-10 px-6 py-24">
-          <Image
-            src="/charlie.jpg"
-            alt="Charlie Allen"
-            width={480}
-            height={480}
-            className="aspect-square w-full max-w-[360px] flex-none object-cover"
-          />
+          <ProfileVideo className="aspect-[3/4] w-full max-w-[360px] flex-none object-cover" />
           <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
             <h2 className={sectionHeading}>Who’s in the container?</h2>
             <p className="text-xl">

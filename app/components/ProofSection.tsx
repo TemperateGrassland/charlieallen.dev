@@ -31,6 +31,9 @@ export default function ProofSection() {
 
         <Link
           href={`/work/${featured.slug}/`}
+          data-umami-event="Open case study"
+          data-umami-event-location="home"
+          data-umami-event-case-study={featured.slug}
           className="group block bg-white p-8 no-underline sm:p-10"
         >
           <DraftBadge published={featured.published} />

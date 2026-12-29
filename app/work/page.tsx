@@ -38,6 +38,9 @@ export default function Work() {
               <li key={study.slug}>
                 <Link
                   href={`/work/${study.slug}/`}
+                  data-umami-event="Open case study"
+                  data-umami-event-location="work page"
+                  data-umami-event-case-study={study.slug}
                   className="group grid gap-x-12 gap-y-4 bg-paper p-8 no-underline sm:p-10 md:grid-cols-[1fr_auto] md:items-end"
                 >
                   <div>

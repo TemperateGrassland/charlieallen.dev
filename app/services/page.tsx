@@ -70,7 +70,7 @@ export default function Services() {
         <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-500">
           Services
         </p>
-        <h1 className="mt-6 text-4xl font-serif font-normal leading-[1.1] text-ink sm:text-5xl">
+        <h1 className="mt-6 text-4xl font-serif leading-[1.1] text-ink sm:text-5xl">
           What I do.
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
@@ -86,7 +86,7 @@ export default function Services() {
               </span>
               <div className="flex-1">
                 <div className="flex flex-wrap items-baseline gap-x-3">
-                  <h2 className="text-2xl font-serif font-normal text-ink">
+                  <h2 className="text-2xl font-serif text-ink">
                     {service.name}
                   </h2>
                   {service.tagline && (
@@ -125,7 +125,7 @@ export default function Services() {
         </div>
 
         <div className="mt-24 border-t border-zinc-200 pt-16 dark:border-zinc-900">
-          <h2 className="text-2xl font-serif font-normal text-ink">
+          <h2 className="text-2xl font-serif text-ink">
             Not sure where to start?
           </h2>
           <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">

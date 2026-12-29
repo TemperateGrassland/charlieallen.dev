@@ -17,10 +17,12 @@ const figtree = localFont({
   display: "swap",
 });
 
-const youngSerif = localFont({
-  src: "./fonts/young-serif-latin-400-normal.woff2",
-  weight: "400",
-  variable: "--font-young-serif",
+// Headings. Variable font: every weight, and letter shapes that adjust to
+// the size they're set at (optical sizing).
+const sourceSerif = localFont({
+  src: "./fonts/source-serif-4-latin-variable.woff2",
+  weight: "200 900",
+  variable: "--font-source-serif",
   display: "swap",
 });
 
@@ -57,7 +59,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${figtree.variable} ${youngSerif.variable}`}>
+    <html lang="en" className={`${figtree.variable} ${sourceSerif.variable}`}>
       <body className="flex min-h-screen flex-col text-lg leading-normal antialiased">
         <Navbar />
         <main className="flex-1">{children}</main>

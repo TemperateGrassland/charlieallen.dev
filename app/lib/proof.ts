@@ -37,35 +37,33 @@ export const caseStudies: CaseStudy[] = [
     client: "A UK housing provider’s comms team",
     title: "The morning news round-up, done before the team logs on",
     summary:
-      "A daily briefing of the housing stories that matter to them, picked out by AI running on my own hardware.",
+      "A daily briefing of the housing stories that matter to them, picked out by AI running on a secure cloud deployment.",
     problem: [
-      "Every morning, someone in the comms team went through news sites and trade press looking for stories about the sector, the organisation and the people it houses. It took [how long] a day, and things still slipped through.",
-      "Off-the-shelf monitoring services were [too expensive / too noisy / not built for housing], and the team didn’t want their searches sitting on someone else’s platform.",
+      "Each morning, someone in the comms team went through news sites and trade press looking for stories about the sector, the organisation and the people it houses. It took 25 minutes each day, and things still slipped through.",
+      "Off-the-shelf monitoring services were expensive, noisy and not built for housing. The team didn’t want another wall of text to sift through.",
     ],
     built: [
-      "A small tool that checks [31] housing news sources every morning, uses AI to pick out the stories that matter to this team, and sends a short digest to the channel they already use.",
-      "The AI runs on open models on my own hardware in Norwich, with short, focused prompts, so it’s quick, cheap to run and nothing goes to a big AI company.",
+      "A small tool that checks ~30 housing news sources every morning, picks out the stories that matter to them, and sends a short digest to the channel they already use.",
+      "The AI runs on open source models - it’s quick, cheap to run and nothing goes to a big AI company.",
       "It plays fair with publishers. Government sources get a proper summary. Trade and national press get the headline and a link, so the team reads the full story at the source.",
     ],
     results: [
-      { figure: "[X hours]", label: "saved every week" },
-      { figure: "[X]", label: "sources checked every morning" },
-      { figure: "[e.g. 8am]", label: "briefing in the team’s chat, daily" },
+      { figure: "1.25 hours", label: "saved every week" },
+      { figure: "31", label: "sources checked every morning" },
+      { figure: "0830 am", label: "briefing in the team’s chat, daily" },
     ],
     stack: [
-      "Open AI models on local hardware",
-      "Python",
-      "Raspberry Pi",
-      "WhatsApp and Discord delivery",
+      "Open AI models on cloud hardware",
+      "e-mail delivery",
     ],
     testimonial: {
       quote:
         "[One specific line about what changed, e.g. a story they caught early or the time it saves]",
-      name: "[Name]",
-      role: "[Role], a UK housing provider",
-      published: false,
+      name: "Molly",
+      role: "Head of Communications & Engagement, a UK housing provider",
+      published: true,
     },
-    published: false,
+    published: true,
   },
 ];
 

@@ -2,6 +2,13 @@
 
 import { useState } from "react";
 
+// Set by the Umami script in layout.tsx; missing if it's blocked or not loaded.
+declare global {
+  interface Window {
+    umami?: { track: (event: string, data?: Record<string, string>) => void };
+  }
+}
+
 export type Problem = {
   id: string;
   problem: string;
@@ -27,13 +34,18 @@ export default function ProblemPicker({
     () => new Set(initiallyTicked),
   );
 
-  const toggle = (id: string) =>
+  const toggle = (id: string) => {
+    const item = problems.find((p) => p.id === id);
+    if (item && !ticked.has(id)) {
+      window.umami?.track("Tick a problem", { service: item.service });
+    }
     setTicked((current) => {
       const next = new Set(current);
       if (next.has(id)) next.delete(id);
       else next.add(id);
       return next;
     });
+  };
 
   const picked = problems.filter((p) => ticked.has(p.id)).map((p) => p.service);
 

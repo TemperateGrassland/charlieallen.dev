@@ -94,9 +94,9 @@ export default function Home() {
             >
               Book a free 30-minute chat
             </a>
-            <a href="#whats-up" className="py-3 underline underline-offset-4">
+            <Link href="/services/" className="py-3 underline underline-offset-4">
               See what I do
-            </a>
+            </Link>
           </div>
         </div>
       </section>

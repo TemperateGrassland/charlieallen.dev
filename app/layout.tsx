@@ -1,6 +1,7 @@
 import "./globals.css";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
@@ -61,6 +62,13 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        {/* Umami: cookie-free analytics. data-domains stops local dev visits being counted. */}
+        <Script
+          src="https://cloud.umami.is/script.js"
+          data-website-id="ed65805c-1768-4825-b313-ca66112c9ab9"
+          data-domains="charlieallen.dev"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

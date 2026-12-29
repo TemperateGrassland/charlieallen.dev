@@ -43,6 +43,8 @@ export default function Navbar() {
           ))}
           <a
             href={BOOKING_URL}
+            data-umami-event="Book a chat"
+            data-umami-event-location="header"
             target="_blank"
             rel="noopener noreferrer"
             className="py-2.5 underline underline-offset-4"

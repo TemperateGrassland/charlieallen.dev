@@ -63,6 +63,8 @@ export default function Home() {
           <div className="mt-7.5 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
             <a
               href={BOOKING_URL}
+            data-umami-event="Book a chat"
+            data-umami-event-location="home hero"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-sketch"
@@ -111,6 +113,8 @@ export default function Home() {
         <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
           <a
             href={BOOKING_URL}
+            data-umami-event="Book a chat"
+            data-umami-event-location="home problem list"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-sketch"

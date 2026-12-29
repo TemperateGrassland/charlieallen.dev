@@ -3,16 +3,21 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BOOKING_URL } from "../lib/site";
+import { visibleCaseStudies } from "../lib/proof";
 
+// "My work" appears once there's at least one published case study
+// (always in `npm run dev`, where drafts show).
 const navLinks = [
   { href: "/services", label: "What I do" },
   { href: "/about", label: "My story" },
+  ...(visibleCaseStudies().length ? [{ href: "/work", label: "My work" }] : []),
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
+  // A case study page counts as being in "My work"
   const isActive = (href: string) =>
-    pathname === href || pathname === `${href}/`;
+    pathname === href || pathname.startsWith(`${href}/`);
 
   return (
     <header className="bg-night text-white">
@@ -28,7 +33,7 @@ export default function Navbar() {
           />
         </Link>
 
-        <nav className="flex flex-wrap items-center gap-x-7 gap-y-1 font-medium">
+        <nav className="flex flex-wrap items-center gap-x-4 gap-y-1 text-base font-medium sm:gap-x-7 sm:text-lg">
           {navLinks.map((link) => (
             <Link
               key={link.href}

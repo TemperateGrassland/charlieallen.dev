@@ -56,15 +56,15 @@ export default function Home() {
         <picture>
           <source
             type="image/webp"
-            srcSet="/container-park-960.webp 960w, /container-park-1600.webp 1600w, /container-park-2400.webp 2400w"
+            srcSet="/container-yard-960.webp 960w, /container-yard-1600.webp 1600w, /container-yard-2400.webp 2400w"
             sizes="100vw"
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/container-park-1600.jpg"
-            alt="Rows of colourful shipping containers under festoon lights in Norwich"
+            src="/container-yard-1600.jpg"
+            alt="A yard of colourful shipping containers under festoon lights in Norwich"
             width={1600}
-            height={1200}
+            height={765}
             fetchPriority="high"
             className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
           />

@@ -1,7 +1,27 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+
+// Fonts are bundled with the site (no call to Google at build or page load).
+const figtree = localFont({
+  src: [
+    { path: "./fonts/figtree-latin-400-normal.woff2", weight: "400" },
+    { path: "./fonts/figtree-latin-500-normal.woff2", weight: "500" },
+    { path: "./fonts/figtree-latin-600-normal.woff2", weight: "600" },
+    { path: "./fonts/figtree-latin-700-normal.woff2", weight: "700" },
+  ],
+  variable: "--font-figtree",
+  display: "swap",
+});
+
+const youngSerif = localFont({
+  src: "./fonts/young-serif-latin-400-normal.woff2",
+  weight: "400",
+  variable: "--font-young-serif",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://charlieallen.dev"),
@@ -36,8 +56,8 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className="flex min-h-screen flex-col antialiased">
+    <html lang="en" className={`${figtree.variable} ${youngSerif.variable}`}>
+      <body className="flex min-h-screen flex-col text-lg leading-normal antialiased">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

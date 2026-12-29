@@ -2,44 +2,55 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { BOOKING_URL } from "../lib/site";
+
+const navLinks = [
+  { href: "/services", label: "What I do" },
+  { href: "/about", label: "My story" },
+];
 
 export default function Navbar() {
   const pathname = usePathname();
-
-  const navLinks = [
-    { href: "/", label: "Home" },
-    { href: "/about", label: "About" },
-    { href: "/services", label: "Services" },
-  ];
+  const isActive = (href: string) =>
+    pathname === href || pathname === `${href}/`;
 
   return (
-    <nav className="border-b border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between">
-          <Link
-            href="/"
-            className="text-xl font-bold text-zinc-900 dark:text-zinc-50"
-          >
-            Charlie Allen
-          </Link>
+    <header className="bg-night text-white">
+      <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-x-8 gap-y-3 px-6 pt-6 pb-2">
+        <Link href="/" className="block" aria-label="Charlie Allen, home">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/charlie-allen-logo.svg"
+            alt=""
+            width={180}
+            height={60}
+            className="h-12 w-auto sm:h-14"
+          />
+        </Link>
 
-          <div className="flex gap-1 sm:gap-2">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
-                  pathname === link.href
-                    ? "bg-zinc-100 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-50"
-                    : "text-zinc-600 hover:bg-zinc-50 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-50"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
-          </div>
-        </div>
+        <nav className="flex flex-wrap items-center gap-x-7 gap-y-1 font-medium">
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              aria-current={isActive(link.href) ? "page" : undefined}
+              className={`py-2.5 decoration-sun decoration-2 underline-offset-8 hover:underline ${
+                isActive(link.href) ? "underline" : "no-underline"
+              }`}
+            >
+              {link.label}
+            </Link>
+          ))}
+          <a
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="py-2.5 underline underline-offset-4"
+          >
+            Book a chat
+          </a>
+        </nav>
       </div>
-    </nav>
+    </header>
   );
 }

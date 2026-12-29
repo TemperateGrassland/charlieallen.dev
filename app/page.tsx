@@ -1,31 +1,40 @@
 import Link from "next/link";
 import Image from "next/image";
 import { BOOKING_URL } from "./lib/site";
+import ProblemPicker, { type Problem } from "./components/ProblemPicker";
 
-const problems = [
+const problems: Problem[] = [
   {
+    id: "review",
     problem: "We all use ChatGPT. Nobody’s talked about it.",
     answer:
       "Client details are going in and nobody’s set any rules. I’ll find out what’s being used and help you make it safe.",
     service: "Review",
+    colour: "#9be0c2",
   },
   {
+    id: "plan",
     problem: "I know it could help. I don’t know where to start.",
     answer:
       "There’s a new tool every week and they all promise the world. I’ll tell you which ones are worth your time.",
     service: "Plan",
+    colour: "#ffd65c",
   },
   {
+    id: "build",
     problem: "I’m losing hours to the same boring job.",
     answer:
       "Copying, chasing, sorting, reporting. I’ll build something that does it for you.",
     service: "Build",
+    colour: "#c7b5f5",
   },
   {
+    id: "deploy",
     problem: "I want AI, but I don’t want to hand over my data.",
     answer:
       "Have your own. I’ll set up a small machine in your office, running AI that belongs to you.",
     service: "Deploy",
+    colour: "#ff9a80",
   },
 ];
 
@@ -35,138 +44,122 @@ const employers = [
   { company: "Darktrace", team: "Platform team" },
 ];
 
+const sectionHeading =
+  "font-serif text-[clamp(36px,5vw,62px)] leading-[1.08] text-balance";
+
 export default function Home() {
   return (
-    <div className="bg-zinc-50 dark:bg-black">
-      {/* Hero */}
-      <section className="mx-auto flex min-h-[70vh] max-w-3xl flex-col justify-center px-6 py-24 sm:py-32">
-        <div className="flex items-center gap-4">
-          <Image
-            src="/charlie.jpg"
-            alt="Charlie Allen"
-            width={64}
-            height={64}
-            className="h-16 w-16 rounded-full object-cover ring-1 ring-zinc-200 dark:ring-zinc-800"
-            priority
-          />
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-500">
-            Charlie Allen
-          </p>
-        </div>
-
-        <h1 className="mt-8 text-4xl font-semibold leading-[1.1] tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-5xl md:text-6xl">
-          Building and shipping AI.
-        </h1>
-
-        <div className="mt-8 max-w-2xl space-y-6">
-          <p className="text-xl leading-relaxed text-zinc-700 dark:text-zinc-300">
+    <>
+      {/* Hero: carries on from the navy header */}
+      <section className="bg-night text-white">
+        <div className="mx-auto max-w-[1200px] px-6 pt-11 text-center">
+          <h1 className="mx-auto max-w-[1020px] font-serif text-[clamp(40px,6.2vw,80px)] leading-[1.04] text-balance">
+            Building and shipping AI.
+          </h1>
+          <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance">
             I’m Charlie. I help small businesses, start-ups and contractors
             build AI safely. No enterprise price tag. No corporate waffle.
           </p>
+          <div className="mt-7.5 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
+            <a
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-sketch"
+            >
+              Book a free 30-minute chat
+            </a>
+            <a href="#whats-up" className="py-3 underline underline-offset-4">
+              See what I do
+            </a>
+          </div>
         </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/container-night.svg"
+          alt="A shipping container at night with its side open and the lights on, a desk inside and a bike leaning outside"
+          width={1280}
+          height={430}
+          className="mt-4.5 block h-auto w-full"
+        />
+      </section>
 
-        <div className="mt-10">
+      {/* So, what's up? */}
+      <section
+        id="whats-up"
+        className="mx-auto max-w-[1200px] scroll-mt-6 px-6 pt-20 pb-22"
+      >
+        <div className="flex items-start gap-1.5">
+          <h2 className={sectionHeading}>So, what’s up?</h2>
+          <svg
+            aria-hidden="true"
+            width="70"
+            height="64"
+            viewBox="0 0 70 64"
+            className="-mt-5 flex-none"
+          >
+            <path
+              d="M8 4 L18 2 L16 34 L10 36Z M42 14 L50 22 L26 42 L22 38Z M62 42 L66 52 L30 54 L30 49Z"
+              fill="#f2552f"
+            />
+          </svg>
+        </div>
+        <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
+
+        <ProblemPicker problems={problems} initiallyTicked={["review"]} />
+
+        <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
           <a
             href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center rounded-full bg-zinc-900 px-7 py-3 text-base font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
+            className="btn-sketch"
           >
-            Book a free 30-minute chat
+            Talk it through, free
           </a>
-        </div>
-      </section>
-
-      {/* So, what's up? */}
-      <section className="border-t border-zinc-200 dark:border-zinc-900">
-        <div className="mx-auto max-w-3xl px-6 py-24 sm:py-32">
-          <h2 className="text-3xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-4xl">
-            So, what’s up?
-          </h2>
-
-          <div className="mt-14 space-y-12">
-            {problems.map((item) => (
-              <div key={item.service} className="border-l-2 border-zinc-200 pl-6 dark:border-zinc-800">
-                <p className="text-xl font-medium leading-relaxed text-zinc-900 dark:text-zinc-50">
-                  “{item.problem}”
-                </p>
-                <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-                  {item.answer}
-                </p>
-                <p className="mt-4 text-sm font-medium uppercase tracking-[0.15em] text-zinc-500 dark:text-zinc-500">
-                  {item.service}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-14 border-t border-zinc-200 pt-10 dark:border-zinc-900">
-            <p className="text-lg text-zinc-600 dark:text-zinc-400">
-              None of these? Tell me what’s bugging you.
-            </p>
-            <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center">
-              <a
-                href={BOOKING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full bg-zinc-900 px-7 py-3 text-base font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
-              >
-                Talk it through, free
-              </a>
-              <Link
-                href="/services"
-                className="inline-flex items-center justify-center px-2 py-3 text-base font-medium text-zinc-700 transition-colors hover:text-zinc-900 dark:text-zinc-300 dark:hover:text-zinc-50"
-              >
-                What’s involved? →
-              </Link>
-            </div>
-          </div>
+          <Link href="/services" className="py-3 font-bold underline underline-offset-4">
+            What’s involved?
+          </Link>
         </div>
       </section>
 
       {/* Who's in the container? */}
-      <section className="border-t border-zinc-200 dark:border-zinc-900">
-        <div className="mx-auto max-w-3xl px-6 py-24 sm:py-32">
-          <h2 className="text-3xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-4xl">
-            Who’s in the container?
-          </h2>
-          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-            Me, Charlie. I think big tech isn’t the only answer for AI. It’s
-            helped, but we’ve moved on. So now I build AI systems from a shipping
-            container in Norwich and host them locally.
-          </p>
-          <Link
-            href="/about"
-            className="mt-6 inline-flex items-center text-base font-medium text-zinc-900 underline-offset-4 hover:underline dark:text-zinc-50"
-          >
-            Get to know me →
-          </Link>
+      <section className="bg-lilac">
+        <div className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-16 gap-y-10 px-6 py-24">
+          <Image
+            src="/charlie.jpg"
+            alt="Charlie Allen"
+            width={480}
+            height={480}
+            className="aspect-square w-full max-w-[360px] flex-none object-cover"
+          />
+          <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
+            <h2 className={sectionHeading}>Who’s in the container?</h2>
+            <p className="text-xl">
+              Me, Charlie. I think big tech isn’t the only answer for AI. It’s
+              helped, but we’ve moved on. So now I build AI systems from a
+              shipping container in Norwich and host them locally.
+            </p>
+            <Link href="/about" className="py-2.5 font-bold underline underline-offset-4">
+              Get to know me
+            </Link>
 
-          <div className="mt-16 border-t border-zinc-200 pt-10 dark:border-zinc-900">
-            <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-500">
-              Before the container
-            </p>
-            <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-              You might remember me from:
-            </p>
-            <ul className="mt-6 space-y-3">
-              {employers.map((employer) => (
-                <li
-                  key={employer.company}
-                  className="flex items-baseline gap-3 text-lg text-zinc-700 dark:text-zinc-300"
-                >
-                  <span className="font-semibold text-zinc-900 dark:text-zinc-50">
-                    {employer.company}
-                  </span>
-                  <span className="text-zinc-500 dark:text-zinc-500">
+            <div className="mt-4 w-full border-t-2 border-ink pt-6">
+              <p>Before the container, you might remember me from</p>
+              <ul className="mt-4 flex flex-wrap justify-between gap-x-12 gap-y-5">
+                {employers.map((employer) => (
+                  <li key={employer.company}>
+                    <span className="block font-serif text-[34px] leading-[1.1]">
+                      {employer.company}
+                    </span>
                     {employer.team}
-                  </span>
-                </li>
-              ))}
-            </ul>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
-    </div>
+    </>
   );
 }

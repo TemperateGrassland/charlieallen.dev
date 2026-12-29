@@ -65,12 +65,12 @@ const services: Service[] = [
 
 export default function Services() {
   return (
-    <div className="bg-zinc-50 dark:bg-black">
+    <div className="bg-white">
       <div className="mx-auto max-w-3xl px-6 py-24 sm:py-32">
         <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-500">
           Services
         </p>
-        <h1 className="mt-6 text-4xl font-semibold leading-[1.1] tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-5xl">
+        <h1 className="mt-6 text-4xl font-serif font-normal leading-[1.1] text-ink sm:text-5xl">
           What I do.
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
@@ -86,7 +86,7 @@ export default function Services() {
               </span>
               <div className="flex-1">
                 <div className="flex flex-wrap items-baseline gap-x-3">
-                  <h2 className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+                  <h2 className="text-2xl font-serif font-normal text-ink">
                     {service.name}
                   </h2>
                   {service.tagline && (
@@ -125,7 +125,7 @@ export default function Services() {
         </div>
 
         <div className="mt-24 border-t border-zinc-200 pt-16 dark:border-zinc-900">
-          <h2 className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+          <h2 className="text-2xl font-serif font-normal text-ink">
             Not sure where to start?
           </h2>
           <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
@@ -136,7 +136,7 @@ export default function Services() {
             href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex items-center justify-center rounded-full bg-zinc-900 px-7 py-3 text-base font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
+            className="mt-8 btn-sketch"
           >
             Book a free 30-minute chat
           </a>

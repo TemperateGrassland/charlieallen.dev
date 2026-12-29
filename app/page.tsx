@@ -66,24 +66,22 @@ export default function Home() {
             width={1600}
             height={1200}
             fetchPriority="high"
-            className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_62%] sm:object-[50%_45%]"
+            className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
           />
         </picture>
         {/* Navy wash so the headline reads over the sky */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-[linear-gradient(to_bottom,#14223a_0%,rgba(20,34,58,0.62)_22%,rgba(20,34,58,0.5)_42%,rgba(20,34,58,0)_66%)]"
+          className="absolute inset-0 -z-10 bg-[linear-gradient(to_bottom,#14223a_0%,rgba(20,34,58,0.7)_20%,rgba(20,34,58,0.6)_58%,rgba(20,34,58,0.15)_88%)]"
         />
-        <div className="mx-auto max-w-[1200px] px-6 pt-11 pb-[clamp(170px,36vw,500px)] text-center">
-          <h1 className="mx-auto max-w-[1020px] font-serif [text-shadow:0_2px_24px_rgba(12,22,38,0.55)] text-[clamp(38px,5.2vw,68px)] leading-[1.06] text-balance">
-            Your team’s already using AI.{" "}
-            <br className="hidden md:inline" />
-            Let’s make it work for you.
+        <div className="mx-auto max-w-[1200px] px-6 pt-11 pb-[clamp(110px,17vw,240px)] text-center">
+          <h1 className="mx-auto max-w-[1020px] font-serif [text-shadow:0_2px_24px_rgba(12,22,38,0.55)] text-[clamp(42px,6.2vw,80px)] leading-[1.04] text-balance">
+            Building and shipping AI{" "}
+            <br className="hidden sm:inline" />
+            {/* Let’s make it work. */}
           </h1>
           <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance [text-shadow:0_1px_14px_rgba(12,22,38,0.7)]">
-            I’m Charlie, an AI consultant for small businesses. I’ll find
-            where AI can save you time, set it up safely, and stick around
-            when it breaks.
+            I’m Charlie, an AI consultant for small businesses.
           </p>
           <div className="mt-7.5 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
             <a

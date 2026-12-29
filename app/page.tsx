@@ -51,13 +51,34 @@ const sectionHeading =
 export default function Home() {
   return (
     <>
-      {/* Hero: carries on from the navy header */}
-      <section className="bg-night text-white">
-        <div className="mx-auto max-w-[1200px] px-6 pt-11 text-center">
-          <h1 className="mx-auto max-w-[1020px] font-serif text-[clamp(40px,6.2vw,80px)] leading-[1.04] text-balance">
+      {/* Hero: the container park photo, fading up into the navy header */}
+      <section className="relative isolate overflow-hidden bg-night text-white">
+        <picture>
+          <source
+            type="image/webp"
+            srcSet="/container-park-960.webp 960w, /container-park-1600.webp 1600w, /container-park-2400.webp 2400w"
+            sizes="100vw"
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/container-park-1600.jpg"
+            alt="Rows of colourful shipping containers under festoon lights in Norwich"
+            width={1600}
+            height={1200}
+            fetchPriority="high"
+            className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_62%] sm:object-[50%_45%]"
+          />
+        </picture>
+        {/* Navy wash so the headline reads over the sky */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-[linear-gradient(to_bottom,#14223a_0%,rgba(20,34,58,0.62)_22%,rgba(20,34,58,0.5)_42%,rgba(20,34,58,0)_66%)]"
+        />
+        <div className="mx-auto max-w-[1200px] px-6 pt-11 pb-[clamp(170px,36vw,500px)] text-center">
+          <h1 className="mx-auto max-w-[1020px] font-serif [text-shadow:0_2px_24px_rgba(12,22,38,0.55)] text-[clamp(40px,6.2vw,80px)] leading-[1.04] text-balance">
             Building and shipping AI.
           </h1>
-          <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance">
+          <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance [text-shadow:0_1px_14px_rgba(12,22,38,0.7)]">
             I’m Charlie. I help small businesses, start-ups and contractors
             build AI safely. No enterprise price tag. No corporate waffle.
           </p>
@@ -77,14 +98,6 @@ export default function Home() {
             </a>
           </div>
         </div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/container-night.svg"
-          alt="A shipping container at night with its side open and the lights on, a desk inside and a bike leaning outside"
-          width={1280}
-          height={430}
-          className="mt-4.5 block h-auto w-full"
-        />
       </section>
 
       {/* So, what's up? */}

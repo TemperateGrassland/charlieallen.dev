@@ -30,7 +30,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-20 flex flex-col justify-between gap-x-8 gap-y-3 text-left text-[15px] text-moon sm:flex-row">
           <p>
-            Shipped from a shipping container in Norwich. © {currentYear} Charlie
+            From a shipping container in Norwich. © {currentYear} Charlie
             Allen
           </p>
           <div className="flex gap-6">

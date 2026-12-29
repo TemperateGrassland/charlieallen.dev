@@ -16,13 +16,19 @@ export default function Footer() {
         <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
           <a
             href={BOOKING_URL}
+            data-umami-event="Book a chat"
+            data-umami-event-location="footer"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-sketch"
           >
             Book a free chat
           </a>
-          <a href={`mailto:${EMAIL}`} className="py-3 underline underline-offset-4">
+          <a
+            href={`mailto:${EMAIL}`}
+            data-umami-event="Email"
+            data-umami-event-location="footer"
+            className="py-3 underline underline-offset-4">
             {EMAIL}
           </a>
         </div>
@@ -50,7 +56,12 @@ export default function Footer() {
             >
               LinkedIn
             </a>
-            <a href={`mailto:${EMAIL}`} className="hover:text-white">
+            <a
+              href={`mailto:${EMAIL}`}
+              data-umami-event="Email"
+              data-umami-event-location="footer links"
+              className="hover:text-white"
+            >
               Email
             </a>
           </div>

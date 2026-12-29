@@ -84,6 +84,8 @@ export default function About() {
             If any of this sounds like someone you’d get on with,{" "}
             <a
               href={BOOKING_URL}
+            data-umami-event="Book a chat"
+            data-umami-event-location="about page"
               target="_blank"
               rel="noopener noreferrer"
               className="font-medium text-zinc-900 underline underline-offset-4 dark:text-zinc-50"

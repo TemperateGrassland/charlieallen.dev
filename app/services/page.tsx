@@ -134,6 +134,8 @@ export default function Services() {
           </p>
           <a
             href={BOOKING_URL}
+            data-umami-event="Book a chat"
+            data-umami-event-location="services page"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-8 btn-sketch"

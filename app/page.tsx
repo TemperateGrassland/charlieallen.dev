@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { BOOKING_URL } from "./lib/site";
 import ProblemPicker, { type Problem } from "./components/ProblemPicker";
+import ProofSection from "./components/ProofSection";
 
 const problems: Problem[] = [
   {
@@ -126,6 +127,9 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      {/* Recent work: hidden until a case study in lib/proof.ts is published */}
+      <ProofSection />
 
       {/* Who's in the container? */}
       <section className="bg-lilac">

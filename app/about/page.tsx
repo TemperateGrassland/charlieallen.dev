@@ -15,12 +15,12 @@ const employers = [
 
 export default function About() {
   return (
-    <div className="bg-zinc-50 dark:bg-black">
+    <div className="bg-white">
       <div className="mx-auto max-w-3xl px-6 py-24 sm:py-32">
         <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-500">
           About
         </p>
-        <h1 className="mt-6 text-4xl font-semibold leading-[1.1] tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-5xl">
+        <h1 className="mt-6 text-4xl font-serif font-normal leading-[1.1] text-ink sm:text-5xl">
           Hello, I’m Charlie.
         </h1>
 
@@ -61,7 +61,7 @@ export default function About() {
 
         {/* What I took from all that */}
         <div className="mt-16 border-t border-zinc-200 pt-16 dark:border-zinc-900">
-          <h2 className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+          <h2 className="text-2xl font-serif font-normal text-ink">
             What I took from all that
           </h2>
           <div className="mt-6 space-y-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">

@@ -4,67 +4,55 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
+    <footer className="bg-night text-white">
       {/* Get in touch */}
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <div className="max-w-2xl">
-          <h2 className="text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-3xl">
-            Get in touch
-          </h2>
-          <p className="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-            Working on something with AI, or just want a sounding board? Book a
-            free 30-minute chat, or drop me an email.
+      <div className="mx-auto max-w-[1200px] px-6 pt-22 pb-10 text-center">
+        <h2 className="mx-auto max-w-[820px] font-serif text-[clamp(36px,5vw,62px)] leading-[1.08] text-balance">
+          Got a job you’d love to hand over?
+        </h2>
+        <p className="mx-auto mt-5 mb-8 max-w-xl text-xl">
+          Tell me about it. Half an hour, no charge, no hard sell.
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
+          <a
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-sketch"
+          >
+            Book a free chat
+          </a>
+          <a href={`mailto:${EMAIL}`} className="py-3 underline underline-offset-4">
+            {EMAIL}
+          </a>
+        </div>
+
+        {/* Bottom bar */}
+        <div className="mt-20 flex flex-col justify-between gap-x-8 gap-y-3 text-left text-[15px] text-moon sm:flex-row">
+          <p>
+            Shipped from a shipping container in Norwich. © {currentYear} Charlie
+            Allen
           </p>
-          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+          <div className="flex gap-6">
             <a
-              href={BOOKING_URL}
+              href={GITHUB}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-zinc-900 px-7 py-3 text-base font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
+              className="hover:text-white"
             >
-              Book a free 30-minute chat
+              GitHub
             </a>
             <a
-              href={`mailto:${EMAIL}`}
-              className="inline-flex items-center justify-center px-2 py-3 text-base font-medium text-zinc-700 transition-colors hover:text-zinc-900 dark:text-zinc-300 dark:hover:text-zinc-50"
+              href={LINKEDIN}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white"
             >
-              {EMAIL}
+              LinkedIn
             </a>
-          </div>
-        </div>
-      </div>
-
-      {/* Bottom bar */}
-      <div className="border-t border-zinc-200 dark:border-zinc-800">
-        <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
-              © {currentYear} Charlie Allen. All rights reserved.
-            </p>
-            <div className="flex gap-6">
-              <a
-                href={GITHUB}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50"
-              >
-                GitHub
-              </a>
-              <a
-                href={LINKEDIN}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50"
-              >
-                LinkedIn
-              </a>
-              <a
-                href={`mailto:${EMAIL}`}
-                className="text-sm text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50"
-              >
-                Email
-              </a>
-            </div>
+            <a href={`mailto:${EMAIL}`} className="hover:text-white">
+              Email
+            </a>
           </div>
         </div>
       </div>

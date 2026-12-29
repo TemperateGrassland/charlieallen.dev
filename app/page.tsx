@@ -106,21 +106,7 @@ export default function Home() {
         id="whats-up"
         className="mx-auto max-w-[1200px] scroll-mt-6 px-6 pt-20 pb-22"
       >
-        <div className="flex items-start gap-1.5">
-          <h2 className={sectionHeading}>So, what’s up?</h2>
-          <svg
-            aria-hidden="true"
-            width="70"
-            height="64"
-            viewBox="0 0 70 64"
-            className="-mt-5 flex-none"
-          >
-            <path
-              d="M8 4 L18 2 L16 34 L10 36Z M42 14 L50 22 L26 42 L22 38Z M62 42 L66 52 L30 54 L30 49Z"
-              fill="#f2552f"
-            />
-          </svg>
-        </div>
+        <h2 className={sectionHeading}>So, what’s up?</h2>
         <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
 
         <ProblemPicker problems={problems} initiallyTicked={["review"]} />

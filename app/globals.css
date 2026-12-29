@@ -23,7 +23,15 @@
   --color-paper: #f1f1f3;
   --color-brick: #8a2a12;
   --font-sans: var(--font-figtree), system-ui, sans-serif;
-  --font-serif: var(--font-young-serif), Georgia, serif;
+  --font-serif: var(--font-source-serif), Georgia, serif;
+}
+
+/* Serif headings are semibold by default; a weight utility still wins */
+@layer components {
+  .font-serif {
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
 }
 
 body {

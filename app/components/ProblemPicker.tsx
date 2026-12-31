@@ -57,7 +57,7 @@ export default function ProblemPicker({
             <label
               key={item.id}
               className="flex cursor-pointer flex-wrap items-start gap-x-7 gap-y-3 px-7 py-6.5 transition-colors"
-              style={{ background: on ? item.colour : "var(--color-paper)" }}
+              style={{ background: on ? item.colour : "#ffffff" }}
             >
               <span className="relative size-[34px] flex-none">
                 <input

@@ -43,7 +43,7 @@ const problems: Problem[] = [
     answer:
       "That can be me. I’ll keep an eye on your systems, fix what’s not working and make them better as things change.",
     service: "Maintain + Improve",
-    colour: "#a9cdf5",
+    colour: "#ffc2dd",
   },
 ];
 
@@ -110,7 +110,7 @@ export default function Home() {
 
       {/* What I help with */}
       <section className="bg-white">
-        <div className="mx-auto max-w-[1200px] px-6 pt-22 pb-12">
+        <div className="mx-auto max-w-[1200px] px-6 py-22">
           <h2 className="max-w-[980px] font-serif text-[clamp(28px,3.6vw,44px)] leading-[1.2] text-pretty">
             Getting AI to do something clever is the easy bit now. Getting it to
             do something useful, every day, without anyone worrying about it, is
@@ -120,29 +120,28 @@ export default function Home() {
       </section>
 
       {/* The tick list */}
-      <section
-        id="whats-up"
-        className="mx-auto max-w-[1200px] scroll-mt-6 px-6 pt-12 pb-22"
-      >
-        <h2 className={sectionHeading}>Where are you with AI?</h2>
-        <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
+      <section id="whats-up" className="bg-container">
+        <div className="mx-auto max-w-[1200px] px-6 py-22">
+          <h2 className={sectionHeading}>Where are you with AI?</h2>
+          <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
 
-        <ProblemPicker problems={problems} />
+          <ProblemPicker problems={problems} />
 
-        <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
-          <a
-            href={BOOKING_URL}
-            data-umami-event="Book a chat"
-            data-umami-event-location="home problem list"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-sketch"
-          >
-            Talk it through, free
-          </a>
-          <Link href="/services" className="py-3 font-bold underline underline-offset-4">
-            What’s involved?
-          </Link>
+          <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
+            <a
+              href={BOOKING_URL}
+              data-umami-event="Book a chat"
+              data-umami-event-location="home problem list"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-sketch"
+            >
+              Talk it through, free
+            </a>
+            <Link href="/services" className="py-3 font-bold underline underline-offset-4">
+              What’s involved?
+            </Link>
+          </div>
         </div>
       </section>
 

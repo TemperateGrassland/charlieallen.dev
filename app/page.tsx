@@ -15,7 +15,7 @@ const problems: Problem[] = [
   },
   {
     id: "own-way",
-    problem: "Everyone’s using AI, but all in their own way.",
+    problem: "Everyone’s using it, but all in their own way.",
     answer:
       "Different tools, company data going in, and nobody really in control. I’ll find out what’s being used and help you agree a safe way to do it.",
     service: "Review + Plan",
@@ -25,15 +25,15 @@ const problems: Problem[] = [
     id: "same-prompts",
     problem: "We type the same prompts in every single day.",
     answer:
-      "You’ve got AI, but you’re still doing the legwork. I’ll build something that gets on with it, and checks with you when it matters.",
+      "You’ve got the tools, but you’re still doing the legwork. I’ll build something that gets on with it, and checks with you when it matters.",
     service: "Build + Deploy",
     colour: "#c7b5f5",
   },
   {
     id: "own-data",
-    problem: "We want to use AI, but keep hold of our data.",
+    problem: "We want to use it, but keep hold of our data.",
     answer:
-      "You can do both. I’ll set up AI that runs on a machine you own, so your data stays with you.",
+      "You can do both. I’ll set it up on a machine you own, so your data stays with you.",
     service: "Build + Deploy",
     colour: "#ff9a80",
   },
@@ -87,8 +87,8 @@ export default function Home() {
             Building &amp; Shipping AI
           </h1>
           <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance [text-shadow:0_1px_14px_rgba(12,22,38,0.7)]">
-            for people and organisations using AI to make things better, not just
-            faster
+            for people and organisations who want to make things better, not
+            just faster
           </p>
           <div className="mt-7.5 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
             <a
@@ -122,7 +122,7 @@ export default function Home() {
       {/* The tick list */}
       <section id="whats-up" className="bg-white">
         <div className="mx-auto max-w-[1200px] px-6 py-22">
-          <h2 className={sectionHeading}>Where are you with AI?</h2>
+          <h2 className={sectionHeading}>Where are you right now?</h2>
           <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
 
           <ProblemPicker problems={problems} />
@@ -152,10 +152,10 @@ export default function Home() {
           <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
             <h2 className={sectionHeading}>Who you’ll be working with</h2>
             <p className="text-xl">
-              Me, Charlie. I’ve worked with AI inside some of the world’s biggest
-              companies. I’ve seen that it works best when every team can use it
-              and people stay in charge. Now I bring that to the places where it
-              can do the most good, from a shipping container in Norwich.
+              Me, Charlie. I’ve worked on this stuff inside some of the world’s
+              biggest companies. I’ve seen that it works best when every team can
+              use it and people stay in charge. Now I bring that to the places
+              where it can do the most good, from a shipping container in Norwich.
             </p>
             <Link href="/about" className="py-2.5 font-bold underline underline-offset-4">
               Get to know me

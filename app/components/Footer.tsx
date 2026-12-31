@@ -1,4 +1,4 @@
-import { BOOKING_URL, EMAIL, GITHUB, LINKEDIN } from "../lib/site";
+import { CONTACT_FORM_URL, EMAIL, GITHUB, LINKEDIN } from "../lib/site";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,8 +12,8 @@ export default function Footer() {
         </h2>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
           <a
-            href={BOOKING_URL}
-            data-umami-event="Book a chat"
+            href={CONTACT_FORM_URL}
+            data-umami-event="Get in touch"
             data-umami-event-location="footer"
             target="_blank"
             rel="noopener noreferrer"

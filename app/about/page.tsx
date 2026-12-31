@@ -29,10 +29,10 @@ export default function About() {
           <p>
             I started at Amazon when you still had to explain what AI was.
             Teaching Alexa that there’s more than one Paris took patience and
-            six engineers.
+            many applied scientists & engineers.
           </p>
           <p>
-            Things have moved on, and now AI is in everyone’s pocket. Building
+            Things have moved on, and now generative AI is in everyone’s pocket. Building
             something new is the quick part. Getting it to work every day, on
             its own and safely, is where the effort goes now.
           </p>
@@ -81,7 +81,7 @@ export default function About() {
           <div className="mt-6 space-y-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
             <p>
               These days I work from a shipping container in Norwich. I’ve built
-              AI systems for clients in here, and my own GPU machine.
+              AI systems for clients in here, and my own GPU machine for running locally hosted AI that I control.
             </p>
             <p>
               I work with a few people at a time, mostly newer organisations

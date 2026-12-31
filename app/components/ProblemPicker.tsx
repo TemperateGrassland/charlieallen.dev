@@ -93,7 +93,7 @@ export default function ProblemPicker({
                 “{item.problem}”
               </span>
               <span className="min-w-0 flex-[1_1_250px]">{item.answer}</span>
-              <span className="flex-[0_0_120px] text-[19px] font-bold">
+              <span className="flex-[0_0_150px] text-[19px] font-bold whitespace-nowrap">
                 {item.service}
               </span>
             </label>

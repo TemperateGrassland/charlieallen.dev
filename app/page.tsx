@@ -76,12 +76,11 @@ export default function Home() {
         />
         <div className="mx-auto max-w-[1200px] px-6 pt-11 pb-[clamp(110px,17vw,240px)] text-center">
           <h1 className="mx-auto max-w-[1020px] font-serif [text-shadow:0_2px_24px_rgba(12,22,38,0.55)] text-[clamp(42px,6.2vw,80px)] leading-[1.04] text-balance">
-            Building and shipping AI{" "}
-            <br className="hidden sm:inline" />
-            {/* Let’s make it work. */}
+            building &amp; shipping AI
           </h1>
           <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance [text-shadow:0_1px_14px_rgba(12,22,38,0.7)]">
-            I’m Charlie, an AI consultant for small businesses.
+            for people and organisations using AI to make things better, not just
+            faster
           </p>
           <div className="mt-7.5 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
             <a
@@ -92,22 +91,32 @@ export default function Home() {
               rel="noopener noreferrer"
               className="btn-sketch"
             >
-              Book a free 30-minute chat
+              say hello
             </a>
             <Link href="/services/" className="py-3 underline underline-offset-4">
-              See what I do
+              how I help
             </Link>
           </div>
         </div>
       </section>
 
-      {/* So, what's up? */}
+      {/* What I help with */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-[1200px] px-6 pt-22 pb-12">
+          <h2 className="max-w-[980px] font-serif text-[clamp(28px,3.6vw,44px)] leading-[1.2] text-pretty">
+            Getting AI to do something clever is the easy bit now. Getting it to
+            do something useful, every day, without anyone worrying about it, is
+            the bit I help with.
+          </h2>
+        </div>
+      </section>
+
+      {/* The tick list */}
       <section
         id="whats-up"
-        className="mx-auto max-w-[1200px] scroll-mt-6 px-6 pt-20 pb-22"
+        className="mx-auto max-w-[1200px] scroll-mt-6 px-6 pt-12 pb-22"
       >
-        <h2 className={sectionHeading}>So, what’s up?</h2>
-        <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
+        <p className="mb-8 text-xl">Tick whatever sounds familiar.</p>
 
         <ProblemPicker problems={problems} initiallyTicked={["review"]} />
 
@@ -138,9 +147,10 @@ export default function Home() {
           <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
             <h2 className={sectionHeading}>Who’s in the container?</h2>
             <p className="text-xl">
-              Me, Charlie. I think big tech isn’t the only answer for AI. It’s
-              helped, but we’ve moved on. So now I build AI systems from a
-              shipping container in Norwich and host them locally.
+              Me, Charlie. I’ve worked with AI inside some of the world’s biggest
+              companies. I’ve seen that it works best when every team can use it
+              and people stay in charge. Now I bring that to the places where it
+              can do the most good, from a shipping container in Norwich.
             </p>
             <Link href="/about" className="py-2.5 font-bold underline underline-offset-4">
               Get to know me

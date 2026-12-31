@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { BOOKING_URL, GITHUB, LINKEDIN } from "../lib/site";
+import Link from "next/link";
+import { GITHUB, LINKEDIN } from "../lib/site";
 
 export const metadata: Metadata = {
   title: "About",
@@ -90,16 +91,14 @@ export default function About() {
             </p>
             <p>
               If we sound like a good fit,{" "}
-              <a
-                href={BOOKING_URL}
-                data-umami-event="Book a chat"
+              <Link
+                href="/contact"
+                data-umami-event="Contact me"
                 data-umami-event-location="about page"
-                target="_blank"
-                rel="noopener noreferrer"
                 className="font-medium text-zinc-900 underline underline-offset-4 dark:text-zinc-50"
               >
-                book a chat
-              </a>
+                contact me
+              </Link>
               , or come and see the container.
             </p>
           </div>

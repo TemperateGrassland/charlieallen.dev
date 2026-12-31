@@ -8,7 +8,7 @@ export default function Footer() {
       {/* Get in touch */}
       <div className="mx-auto max-w-[1200px] px-6 pt-22 pb-10 text-center">
         <h2 className="mx-auto max-w-[820px] font-serif text-[clamp(36px,5vw,62px)] leading-[1.08] text-balance">
-          Want to get more out of AI?
+          Want to make things better?
         </h2>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
           <a

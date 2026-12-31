@@ -25,14 +25,10 @@ function listNames(names: string[]) {
 
 export default function ProblemPicker({
   problems,
-  initiallyTicked = [],
 }: {
   problems: Problem[];
-  initiallyTicked?: string[];
 }) {
-  const [ticked, setTicked] = useState<Set<string>>(
-    () => new Set(initiallyTicked),
-  );
+  const [ticked, setTicked] = useState<Set<string>>(() => new Set());
 
   const toggle = (id: string) => {
     const item = problems.find((p) => p.id === id);

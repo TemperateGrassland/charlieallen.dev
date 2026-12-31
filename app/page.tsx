@@ -127,7 +127,7 @@ export default function Home() {
         <h2 className={sectionHeading}>Where are you with AI?</h2>
         <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
 
-        <ProblemPicker problems={problems} initiallyTicked={["where-to-start"]} />
+        <ProblemPicker problems={problems} />
 
         <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
           <a
@@ -145,9 +145,6 @@ export default function Home() {
           </Link>
         </div>
       </section>
-
-      {/* Recent work: hidden until a case study in lib/proof.ts is published */}
-      <ProofSection />
 
       {/* Who you'll be working with */}
       <section className="bg-lilac">
@@ -181,6 +178,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Recent work: hidden until a case study in lib/proof.ts is published */}
+      <ProofSection />
     </>
   );
 }

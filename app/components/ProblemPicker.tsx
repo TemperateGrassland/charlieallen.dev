@@ -47,7 +47,10 @@ export default function ProblemPicker({
     });
   };
 
-  const picked = problems.filter((p) => ticked.has(p.id)).map((p) => p.service);
+  // Two problems can lead to the same service, so name each service once.
+  const picked = [
+    ...new Set(problems.filter((p) => ticked.has(p.id)).map((p) => p.service)),
+  ];
 
   return (
     <>

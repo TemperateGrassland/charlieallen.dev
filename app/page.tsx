@@ -14,11 +14,11 @@ const problems: Problem[] = [
     colour: "#9be0c2",
   },
   {
-    id: "plan",
+    id: "where-to-start",
     problem: "I know it could help. I don’t know where to start.",
     answer:
       "There’s a new tool every week and they all promise the world. I’ll tell you which ones are worth your time.",
-    service: "Plan",
+    service: "Review",
     colour: "#ffd65c",
   },
   {

@@ -4,7 +4,7 @@ import { BOOKING_URL } from "../lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Four ways I help with AI: Review, Plan, Build and Deploy. Most people should start with a Review.",
+    "Three ways I help with AI: Review, Build and Deploy. Most people should start with a Review.",
 };
 
 type Service = {
@@ -20,23 +20,16 @@ const services: Service[] = [
     name: "Review",
     body: [
       "I spend time with you and your team, look at the tools you already use and find the jobs that eat your week. My job is to make sure AI does something useful, every day, without anyone worrying about it. I want to put humans in the right place, not just in the loop: making sure it solves your problem and you know what the AI is doing, without having to tell it each time.",
+      "Then we decide which tools your business should use, and agree how to use them without putting anyone’s information at risk. It takes one to two weeks, and you finish with a plan you can act on, with the costs and the savings worked out.",
     ],
     whatYouGet: [
-      "A short written report, in plain English",
+      "A written report, in plain English",
       "What to fix first, and what to leave alone",
-      "A price for anything worth building",
-    ],
-    price: "Price on request",
-  },
-  {
-    name: "Plan",
-    body: [
-      "We decide which tools your business should use, and agree how to use them without putting anyone’s information at risk.",
-    ],
-    whatYouGet: [
+      "A step-by-step plan, with what it costs and what it should save you",
       "Which tools to use and what they’ll cost",
       "What’s safe to put into them, and what isn’t",
       "A one-page guide for your team",
+      "A price for anything worth building",
     ],
     price: "Price on request",
   },
@@ -74,7 +67,7 @@ export default function Services() {
           What I do.
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-          Four things, and you don’t need all of them. Most people should start
+          Three things, and you don’t need all of them. Most people should start
           with the Review, because it tells you whether the rest is worth doing.
         </p>
 

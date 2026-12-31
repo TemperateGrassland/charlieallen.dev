@@ -11,7 +11,7 @@ export default function ProofSection() {
   const quote = featured.testimonial;
 
   return (
-    <section className="bg-mint">
+    <section className="bg-white">
       <div className="mx-auto max-w-[1200px] px-6 py-22">
         <p className="mb-6 text-sm font-bold tracking-[0.15em] uppercase">
           Recent work
@@ -34,7 +34,7 @@ export default function ProofSection() {
           data-umami-event="Open case study"
           data-umami-event-location="home"
           data-umami-event-case-study={featured.slug}
-          className="group block bg-white p-8 no-underline sm:p-10"
+          className="group block bg-mint p-8 no-underline sm:p-10"
         >
           <DraftBadge published={featured.published} />
           <p className="text-base">{featured.client}</p>

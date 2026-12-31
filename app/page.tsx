@@ -10,15 +10,15 @@ const problems: Problem[] = [
     problem: "We all use ChatGPT. Nobody’s talked about it.",
     answer:
       "Client details are going in and nobody’s set any rules. I’ll find out what’s being used and help you make it safe.",
-    service: "Review",
+    service: "Review + Plan",
     colour: "#9be0c2",
   },
   {
-    id: "plan",
+    id: "where-to-start",
     problem: "I know it could help. I don’t know where to start.",
     answer:
       "There’s a new tool every week and they all promise the world. I’ll tell you which ones are worth your time.",
-    service: "Plan",
+    service: "Review + Plan",
     colour: "#ffd65c",
   },
   {
@@ -26,7 +26,7 @@ const problems: Problem[] = [
     problem: "I’m losing hours to the same boring job.",
     answer:
       "Copying, chasing, sorting, reporting. I’ll build something that does it for you.",
-    service: "Build",
+    service: "Build + Deploy",
     colour: "#c7b5f5",
   },
   {
@@ -34,7 +34,7 @@ const problems: Problem[] = [
     problem: "I want AI, but I don’t want to hand over my data.",
     answer:
       "Have your own. I’ll set up a small machine in your office, running AI that belongs to you.",
-    service: "Deploy",
+    service: "Build + Deploy",
     colour: "#ff9a80",
   },
 ];

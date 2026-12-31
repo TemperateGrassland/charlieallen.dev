@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | Charlie Allen",
   },
   description:
-    "I help small businesses, start-ups and contractors build AI safely. No enterprise price tag, no corporate waffle. Review, Plan, Build and Deploy, run from a shipping container in Norwich.",
+    "I help small businesses, start-ups and contractors build AI safely. No enterprise price tag, no corporate waffle. Review + Plan, Build + Deploy and Maintain + Improve, run from a shipping container in Norwich.",
   keywords: [
     "AI consultant UK",
     "AI consultant for small business",

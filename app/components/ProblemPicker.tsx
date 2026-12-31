@@ -47,7 +47,10 @@ export default function ProblemPicker({
     });
   };
 
-  const picked = problems.filter((p) => ticked.has(p.id)).map((p) => p.service);
+  // Two problems can lead to the same service, so name each service once.
+  const picked = [
+    ...new Set(problems.filter((p) => ticked.has(p.id)).map((p) => p.service)),
+  ];
 
   return (
     <>
@@ -90,7 +93,7 @@ export default function ProblemPicker({
                 “{item.problem}”
               </span>
               <span className="min-w-0 flex-[1_1_250px]">{item.answer}</span>
-              <span className="flex-[0_0_120px] text-[19px] font-bold">
+              <span className="flex-[0_0_150px] text-[19px] font-bold whitespace-nowrap">
                 {item.service}
               </span>
             </label>

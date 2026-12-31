@@ -77,7 +77,7 @@ export default function Services() {
           What I do.
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-          Three things, and you don’t need all of them. Most people should start
+          Most businesses should start
           with Review + Plan, because it tells you whether the rest is worth
           doing.
         </p>

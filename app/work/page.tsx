@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import DraftBadge from "../components/DraftBadge";
-import { BOOKING_URL } from "../lib/site";
+import { CONTACT_FORM_URL } from "../lib/site";
 import { caseStudies, visibleCaseStudies } from "../lib/proof";
 
 export const metadata: Metadata = {
@@ -71,10 +71,10 @@ export default function Work() {
               you through what I’ve built.
             </p>
             <a
-              href={BOOKING_URL}
+              href={CONTACT_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              data-umami-event="Book a chat"
+              data-umami-event="Get in touch"
               data-umami-event-location="work page"
               className="btn-sketch mt-8"
             >

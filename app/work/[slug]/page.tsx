@@ -39,6 +39,7 @@ export default async function CaseStudyPage({
   const study = find((await params).slug);
   if (!study) notFound();
   const quote = study.testimonial;
+  const quoteText = quote ? (quote.fullQuote ?? [quote.quote]) : [];
 
   return (
     <article>
@@ -99,8 +100,13 @@ export default async function CaseStudyPage({
         <section className="bg-lilac">
           <figure className="mx-auto max-w-[1200px] px-6 py-20">
             <DraftBadge published={quote.published} />
-            <blockquote className="max-w-[900px] font-serif text-[clamp(26px,3.2vw,40px)] leading-[1.2]">
-              “{quote.quote}”
+            <blockquote className="max-w-[900px] space-y-5 font-serif text-[clamp(24px,2.6vw,32px)] leading-[1.3]">
+              {quoteText.map((p, i) => (
+                <p key={p.slice(0, 32)}>
+                  “{p}
+                  {i === quoteText.length - 1 && "”"}
+                </p>
+              ))}
             </blockquote>
             <figcaption className="mt-5">
               <strong>{quote.name}</strong>, {quote.role}

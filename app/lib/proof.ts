@@ -7,7 +7,10 @@
 export const SHOW_DRAFTS = process.env.NODE_ENV === "development";
 
 export type Testimonial = {
+  /** Short version, for the home page */
   quote: string;
+  /** Longer version for the case study page, one string per paragraph */
+  fullQuote?: string[];
   name: string;
   /** Role and organisation, e.g. "Head of Comms, a UK housing provider" */
   role: string;
@@ -34,31 +37,33 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     slug: "media-monitoring",
-    client: "A UK housing provider’s comms team",
-    title: "The morning news round-up, done before the team logs on",
+    client: "A comms team of one, with a lot of demand",
+    title: "The morning news round-up, done by 8.30",
     summary:
-      "A daily briefing of the housing stories that matter to them, picked out by AI running on a secure cloud deployment.",
+      "A daily email that tells the exec and board what’s being said about their sector, their competitors and them. It used to be a job for one busy person. Now it’s automatically sent to their inbox every morning.",
     problem: [
-      "Each morning, someone in the comms team went through news sites and trade press looking for stories about the sector, the organisation and the people it houses. It took 25 minutes each day, and things still slipped through.",
-      "Off-the-shelf monitoring services were expensive, noisy and not built for housing. The team didn’t want another wall of text to sift through.",
+      "When you’re the whole comms team, you do the strategy, keep everyone inside the organisation up to date, and read the news before anyone asks you about it.",
+      "That last one took around 25 minutes every morning, going through news sites and trade press, and things still slipped through. Off-the-shelf services were expensive, noisy and not built for housing.",
     ],
     built: [
-      "A small tool that checks ~30 housing news sources every morning, picks out the stories that matter to them, and sends a short digest to the channel they already use.",
-      "The AI runs on open source models - it’s quick, cheap to run and nothing goes to a big AI company.",
-      "It plays fair with publishers. Government sources get a proper summary. Trade and national press get the headline and a link, so the team reads the full story at the source.",
+      "A tool that checks 31 news sources every morning and picks out what matters. It puts the stories in order, based on the publications they rate and the topics in their business strategy, then sends one short email straight to the exec and board.",
+      "If the organisation is named in a story, it’s marked as a media mention. If one of their products makes the headline, it gets a special mention, so nobody misses it.",
+      "It learns as it goes. When the team tells it what was useful and what wasn’t, the next round-up gets better.",
+      "It runs on open source AI models, so it’s quick, cheap to run, and nothing goes to a big AI company. It plays fair with publishers too. Government news gets a proper summary. For everything else, you get the headline and a link to read it at the source.",
     ],
     results: [
-      { figure: "1.25 hours", label: "saved every week" },
+      { figure: "2 hours", label: "saved every week" },
       { figure: "31", label: "sources checked every morning" },
-      { figure: "0830 am", label: "briefing in the team’s chat, daily" },
+      { figure: "8.30am", label: "in the inbox, every day" },
     ],
-    stack: [
-      "Open AI models on cloud hardware",
-      "e-mail delivery",
-    ],
+    stack: ["Open source AI models", "Secure cloud hosting", "Email delivery"],
     testimonial: {
       quote:
-        "[One specific line about what changed, e.g. a story they caught early or the time it saves]",
+        "We knew there must be a way for AI to do our morning news round-up, but we didn’t know how to build it safely. Charlie took the time to understand exactly what we needed and how AI could actually help. Now it runs on its own.",
+      fullQuote: [
+        "We knew there must be a way for AI to do our morning news round-up, but we didn’t know how to build it safely. Charlie took a lot of time to understand exactly what we needed and how AI could actually help, then built it around us.",
+        "Now it works on its own. It finds the news that matters to us and sends it straight to the people who need it. It learns as it goes too, which was a big point for us, so it stays relevant.",
+      ],
       name: "Molly",
       role: "Head of Communications & Engagement, a UK housing provider",
       published: true,

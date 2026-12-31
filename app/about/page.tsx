@@ -26,17 +26,30 @@ export default function About() {
 
         <div className="mt-12 space-y-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
           <p>
-            I was at Amazon when you still had to explain to people what AI was.
-            I worked on Alexa. Serious money was going into machine learning and
-            language models, and I got to see how it all gets made, including how
-            much of it depends on people checking data by hand.
+            I started at Amazon when you still had to explain what AI was.
+            Teaching Alexa that there’s more than one Paris took patience and
+            six engineers.
           </p>
           <p>
-            Next I had a few months at bet365, teaching a computer to watch video
-            games and keep score. Then Darktrace, a cyber security company, where
-            my job was keeping things running. When a whole cloud region went
-            down, I led the work to get customers’ data back. You never feel the
-            same about backups after that.
+            Things have moved on, and now AI is in everyone’s pocket. Building
+            something new is the quick part. Getting it to work every day, on
+            its own and safely, is where the effort goes now.
+          </p>
+          <p>
+            That’s what I help with. You get the big tech perspective, but in a
+            much more personal way. I try to use AI for good: to make things
+            better, with a person still in control.
+          </p>
+          <p>
+            My next bit of work was in cyber security, where I helped recover
+            people’s data from a data centre that had been bombed. That’s when I
+            properly understood what it means to do things safely, and to keep
+            as much control as you can when so much is out of your hands.
+          </p>
+          <p>
+            AI is on the rise, and like anything new, it can go either way. I
+            like to think there’s a good movement growing around it, of people
+            using it to make things better. Humans are resilient.
           </p>
         </div>
 
@@ -59,21 +72,35 @@ export default function About() {
           </ul>
         </div>
 
-        {/* What I took from all that */}
+        {/* Working with me */}
         <div className="mt-16 border-t border-zinc-200 pt-16 dark:border-zinc-900">
           <h2 className="text-2xl font-serif text-ink">
-            What I took from all that
+            Working with me
           </h2>
           <div className="mt-6 space-y-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
             <p>
-              Getting AI to do something clever is the easy bit nowadays, more of
-              us know how to do it. Getting it to do something useful, every day,
-              without anyone worrying about it, is the job.
+              These days I work from a shipping container in Norwich. I’ve built
+              AI systems for clients in here, and my own GPU machine.
             </p>
             <p>
-              Large companies have whole teams for that. Most small businesses
-              have one person who’s “good with AI” and already has a full-time
-              job. I’d like to be who that person rings.
+              I work with a few people at a time, mostly newer organisations
+              that are thinking ahead and want to do this well. I’ll explain
+              things as we go, so that by the end you can run it without me. And
+              if you don’t need AI, I’ll tell you.
+            </p>
+            <p>
+              If we sound like a good fit,{" "}
+              <a
+                href={BOOKING_URL}
+                data-umami-event="Book a chat"
+                data-umami-event-location="about page"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-zinc-900 underline underline-offset-4 dark:text-zinc-50"
+              >
+                book a chat
+              </a>
+              , or come and see the container.
             </p>
           </div>
         </div>
@@ -81,18 +108,7 @@ export default function About() {
         {/* Sign-off */}
         <div className="mt-16 border-t border-zinc-200 pt-16 dark:border-zinc-900">
           <p className="text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-            If any of this sounds like someone you’d get on with,{" "}
-            <a
-              href={BOOKING_URL}
-            data-umami-event="Book a chat"
-            data-umami-event-location="about page"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-zinc-900 underline underline-offset-4 dark:text-zinc-50"
-            >
-              book a chat
-            </a>
-            . You can also find me on{" "}
+            You can also find me on{" "}
             <a
               href={LINKEDIN}
               target="_blank"

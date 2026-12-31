@@ -109,7 +109,7 @@ export default function Home() {
       </section>
 
       {/* What I help with */}
-      <section className="bg-white">
+      <section className="bg-container">
         <div className="mx-auto max-w-[1200px] px-6 py-22">
           <h2 className="max-w-[980px] font-serif text-[clamp(28px,3.6vw,44px)] leading-[1.2] text-pretty">
             Getting AI to do something clever is the easy bit now. Getting it to
@@ -120,7 +120,7 @@ export default function Home() {
       </section>
 
       {/* The tick list */}
-      <section id="whats-up" className="bg-container">
+      <section id="whats-up" className="bg-white">
         <div className="mx-auto max-w-[1200px] px-6 py-22">
           <h2 className={sectionHeading}>Where are you with AI?</h2>
           <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>

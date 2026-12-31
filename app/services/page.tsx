@@ -43,7 +43,7 @@ const services: Service[] = [
   {
     name: "Build",
     body: [
-      "I make a tool that does one job well. I work with the people who’ll use it, from the first sketch to the day it goes live. People use AI all day now at work, it’s normal, but there’s a skill in building AI that does the job for you.",
+      "I make tools that do the job well. I work with the people who’ll use it, from the first sketch to the day it goes live. People use AI all day now at work, it’s normal, but there’s a skill in building AI that does the job for you.",
     ],
     whatYouGet: [
       "A scope and price agreed before I start",

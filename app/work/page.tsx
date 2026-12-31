@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import DraftBadge from "../components/DraftBadge";
-import { CONTACT_FORM_URL } from "../lib/site";
 import { caseStudies, visibleCaseStudies } from "../lib/proof";
 
 export const metadata: Metadata = {
@@ -70,16 +69,14 @@ export default function Work() {
               Case studies are on their way. In the meantime, I’m happy to talk
               you through what I’ve built.
             </p>
-            <a
-              href={CONTACT_FORM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/contact"
               data-umami-event="Get in touch"
               data-umami-event-location="work page"
               className="btn-sketch mt-8"
             >
               Get in touch
-            </a>
+            </Link>
           </div>
         )}
       </div>

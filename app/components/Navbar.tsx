@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BOOKING_URL } from "../lib/site";
 import { visibleCaseStudies } from "../lib/proof";
 
 // "My work" appears once there's at least one published case study
@@ -33,7 +32,7 @@ export default function Navbar() {
           />
         </Link>
 
-        <nav className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[15px] font-medium sm:gap-x-7 sm:text-lg">
+        <nav className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[15px] font-medium sm:gap-x-7 sm:text-lg">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -46,16 +45,15 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          <a
-            href={BOOKING_URL}
-            data-umami-event="Book a chat"
+          <Link
+            href="/contact"
+            aria-current={isActive("/contact") ? "page" : undefined}
+            data-umami-event="Contact me"
             data-umami-event-location="header"
-            target="_blank"
-            rel="noopener noreferrer"
             className="py-2.5 underline underline-offset-4"
           >
-            Book a chat
-          </a>
+            Contact me
+          </Link>
         </nav>
       </div>
     </header>

@@ -91,16 +91,14 @@ export default function Home() {
             just faster
           </p>
           <div className="mt-7.5 flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
-            <a
-              href={BOOKING_URL}
-            data-umami-event="Book a chat"
-            data-umami-event-location="home hero"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/contact"
+              data-umami-event="Say hello"
+              data-umami-event-location="home hero"
               className="btn-sketch"
             >
               say hello
-            </a>
+            </Link>
             <Link href="/services/" className="py-3 underline underline-offset-4">
               how I help
             </Link>

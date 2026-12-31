@@ -25,10 +25,6 @@ const services: Service[] = [
     ],
     whatYouGet: [
       "A written report, in plain English",
-      "What to fix first, and what to leave alone",
-      "A step-by-step plan, with what it costs and what it should save you",
-      "Which tools to use and what they’ll cost",
-      "What’s safe to put into them, and what isn’t",
       "A one-page guide for your team",
       "A price for anything worth building",
     ],

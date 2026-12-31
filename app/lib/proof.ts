@@ -59,7 +59,7 @@ export const caseStudies: CaseStudy[] = [
     stack: ["Open source AI models", "Secure cloud hosting", "Email delivery"],
     testimonial: {
       quote:
-        "We knew there must be a way for AI to do our morning news round-up, but we didn’t know how to build something safe that would run on its own. Charlie took the time to understand exactly what we needed and how AI could actually help, then built us something totally bespoke.",
+        "Charlie took the time to understand exactly what we needed and how AI could actually help, then built us something totally bespoke.",
       fullQuote: [
         "We knew there must be a way for AI to do our morning news round-up, but we didn’t know how to build it safely. Charlie took a lot of time to understand exactly what we needed and how AI could actually help, then built it around us.",
         "Now it works on its own. It finds the news that matters to us and sends it straight to the people who need it. It learns as it goes too, which was a big point for us, so it stays relevant.",

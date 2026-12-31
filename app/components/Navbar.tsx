@@ -8,7 +8,7 @@ import { visibleCaseStudies } from "../lib/proof";
 // "My work" appears once there's at least one published case study
 // (always in `npm run dev`, where drafts show).
 const navLinks = [
-  { href: "/services", label: "What I do" },
+  { href: "/services", label: "My services" },
   { href: "/about", label: "My story" },
   ...(visibleCaseStudies().length ? [{ href: "/work", label: "My work" }] : []),
 ];
@@ -33,7 +33,7 @@ export default function Navbar() {
           />
         </Link>
 
-        <nav className="flex flex-wrap items-center gap-x-4 gap-y-1 text-base font-medium sm:gap-x-7 sm:text-lg">
+        <nav className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[15px] font-medium sm:gap-x-7 sm:text-lg">
           {navLinks.map((link) => (
             <Link
               key={link.href}

@@ -25,8 +25,7 @@ export default function Work() {
             My work
           </h1>
           <p className="mt-6 max-w-[620px] text-xl">
-            Things I’ve built for real teams. Some clients stay anonymous, but
-            the work is real.
+            Things I’ve built (and shipped)
           </p>
         </div>
       </header>
@@ -79,7 +78,7 @@ export default function Work() {
               data-umami-event-location="work page"
               className="btn-sketch mt-8"
             >
-              Book a free chat
+              Get in touch
             </a>
           </div>
         )}

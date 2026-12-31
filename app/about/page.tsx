@@ -4,7 +4,7 @@ import { BOOKING_URL, GITHUB, LINKEDIN } from "../lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Amazon Alexa, bet365 and Darktrace, now building AI for small businesses from a shipping container in Norwich.",
+    "Amazon Alexa, bet365 and Darktrace, now building AI for newer organisations from a shipping container in Norwich.",
 };
 
 const employers = [

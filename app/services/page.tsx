@@ -33,14 +33,13 @@ const services: Service[] = [
   {
     name: "Build + Deploy",
     body: [
-      "I make a tool that does one job well. I work with the people who’ll use it, from the first sketch to the day it goes live. People use AI all day now at work, it’s normal, but there’s a skill in building AI that does the job for you.",
-      "You choose where it runs: on a machine in your office, or in the cloud. I do both. Some businesses need their information to stay in the building. Others don’t want a machine to look after. I’ll show you what each one costs, who runs it and what it sees, and you decide.",
-      "In your office, I call it AI in a Box: a small computer running open models, on hardware you own. It won’t do everything the big tools do, so I’ll show you what it’s good at before you spend anything.",
+      "I make the tools to get the job done well. I work with the people who’ll use it, from the first sketch to the day it goes live.",
+      "You choose where it runs: on a machine in your office, or in the cloud. Some businesses need their information to stay in the building. Others don’t want a machine to look after. I’ll show you what each one costs, who runs it and what it sees.",
+      "In your office, a small computer running open models, on hardware you own. It won’t do everything the big tools do, so I’ll show you what it’s good at before you spend anything.",
       "In the cloud, there’s no machine to buy or look after. It can run open models too, so your words don’t have to go to a big AI company.",
     ],
     whatYouGet: [
       "A scope and price agreed before I start",
-      "Something tested on your real work",
       "Training and roll-out support",
       "Set-up in your office or in the cloud, whichever suits you",
     ],

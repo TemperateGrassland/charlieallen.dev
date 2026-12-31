@@ -6,36 +6,44 @@ import ProfileVideo from "./components/ProfileVideo";
 
 const problems: Problem[] = [
   {
-    id: "review",
-    problem: "We all use ChatGPT. Nobody’s talked about it.",
+    id: "where-to-start",
+    problem: "We know AI could help. We don’t know where to start.",
     answer:
-      "Client details are going in and nobody’s set any rules. I’ll find out what’s being used and help you make it safe.",
+      "Start with a chat. I’ll look at how you work and tell you what’s worth doing, and what isn’t.",
     service: "Review + Plan",
     colour: "#9be0c2",
   },
   {
-    id: "where-to-start",
-    problem: "I know it could help. I don’t know where to start.",
+    id: "own-way",
+    problem: "Everyone’s using AI, but all in their own way.",
     answer:
-      "There’s a new tool every week and they all promise the world. I’ll tell you which ones are worth your time.",
+      "Different tools, company data going in, and nobody really in control. I’ll find out what’s being used and help you agree a safe way to do it.",
     service: "Review + Plan",
     colour: "#ffd65c",
   },
   {
-    id: "build",
-    problem: "I’m losing hours to the same boring job.",
+    id: "same-prompts",
+    problem: "We type the same prompts in every single day.",
     answer:
-      "Copying, chasing, sorting, reporting. I’ll build something that does it for you.",
+      "You’ve got AI, but you’re still doing the legwork. I’ll build something that gets on with it, and checks with you when it matters.",
     service: "Build + Deploy",
     colour: "#c7b5f5",
   },
   {
-    id: "deploy",
-    problem: "I want AI, but I don’t want to hand over my data.",
+    id: "own-data",
+    problem: "We want to use AI, but keep hold of our data.",
     answer:
-      "Have your own. I’ll set up a small machine in your office, running AI that belongs to you.",
+      "You can do both. I’ll set up AI that runs on a machine you own, so your data stays with you.",
     service: "Build + Deploy",
     colour: "#ff9a80",
+  },
+  {
+    id: "small-team",
+    problem: "We’re a small team. We need someone who gets this stuff.",
+    answer:
+      "That can be me. I’ll keep an eye on your systems, fix what’s not working and make them better as things change.",
+    service: "Maintain + Improve",
+    colour: "#a9cdf5",
   },
 ];
 
@@ -76,7 +84,7 @@ export default function Home() {
         />
         <div className="mx-auto max-w-[1200px] px-6 pt-11 pb-[clamp(110px,17vw,240px)] text-center">
           <h1 className="mx-auto max-w-[1020px] font-serif [text-shadow:0_2px_24px_rgba(12,22,38,0.55)] text-[clamp(42px,6.2vw,80px)] leading-[1.04] text-balance">
-            building &amp; shipping AI
+            Building &amp; Shipping AI
           </h1>
           <p className="mx-auto mt-6 max-w-[620px] text-xl text-balance [text-shadow:0_1px_14px_rgba(12,22,38,0.7)]">
             for people and organisations using AI to make things better, not just
@@ -116,9 +124,10 @@ export default function Home() {
         id="whats-up"
         className="mx-auto max-w-[1200px] scroll-mt-6 px-6 pt-12 pb-22"
       >
-        <p className="mb-8 text-xl">Tick whatever sounds familiar.</p>
+        <h2 className={sectionHeading}>Where are you with AI?</h2>
+        <p className="mt-3.5 mb-8 text-xl">Tick whatever sounds familiar.</p>
 
-        <ProblemPicker problems={problems} initiallyTicked={["review"]} />
+        <ProblemPicker problems={problems} initiallyTicked={["where-to-start"]} />
 
         <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
           <a
@@ -140,12 +149,12 @@ export default function Home() {
       {/* Recent work: hidden until a case study in lib/proof.ts is published */}
       <ProofSection />
 
-      {/* Who's in the container? */}
+      {/* Who you'll be working with */}
       <section className="bg-lilac">
         <div className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-16 gap-y-10 px-6 py-24">
           <ProfileVideo className="aspect-[3/4] w-full max-w-[360px] flex-none object-cover" />
           <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
-            <h2 className={sectionHeading}>Who’s in the container?</h2>
+            <h2 className={sectionHeading}>Who you’ll be working with</h2>
             <p className="text-xl">
               Me, Charlie. I’ve worked with AI inside some of the world’s biggest
               companies. I’ve seen that it works best when every team can use it

@@ -93,7 +93,7 @@ export default function ProblemPicker({
                 “{item.problem}”
               </span>
               <span className="min-w-0 flex-[1_1_250px]">{item.answer}</span>
-              <span className="flex-[0_0_150px] text-[19px] font-bold whitespace-nowrap">
+              <span className="flex-[0_0_185px] text-[19px] font-bold whitespace-nowrap">
                 {item.service}
               </span>
             </label>
@@ -106,7 +106,7 @@ export default function ProblemPicker({
         className="mt-8 font-serif text-[30px] leading-[1.2]"
       >
         {picked.length
-          ? `Sounds like ${listNames(picked)}.`
+          ? listNames(picked)
           : "None of these? Tell me what’s bugging you."}
       </p>
     </>

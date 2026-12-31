@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | Charlie Allen",
   },
   description:
-    "I help small businesses, start-ups and contractors build AI safely. No enterprise price tag, no corporate waffle. Review + Plan, Build + Deploy and Maintain + Improve, run from a shipping container in Norwich.",
+    "I’m Charlie. I help people and organisations use AI to make things better, not just faster. Based in a shipping container in Norwich.",
   keywords: [
     "AI consultant UK",
     "AI consultant for small business",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Charlie Allen | AI Consultant",
     description:
-      "I help small businesses, start-ups and contractors build AI safely. No enterprise price tag, no corporate waffle.",
+      "I’m Charlie. I help people and organisations use AI to make things better, not just faster. Based in a shipping container in Norwich.",
     url: "https://charlieallen.dev",
     siteName: "Charlie Allen",
     type: "website",

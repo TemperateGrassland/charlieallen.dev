@@ -58,7 +58,7 @@ const services: Service[] = [
   },
   {
     name: "Maintain + Improve",
-    lead: "I look after the tools I’ve built for you, and make them better once your team has used them.",
+    lead: "I look after the tools I’ve built for you.",
     body: [
       "Going live isn’t the end of it. AI models get replaced, prices move and your work changes.",
       "Small tweaks are included. If you want something bigger, I’ll write down what it involves and give you a quote before I start.",

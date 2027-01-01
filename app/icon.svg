@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- Drawn on a 16px grid so it stays sharp in a browser tab: six identical
+       1px bars (the two ends included) with identical 2px gaps. -->
+  <path fill="#ffd65c" d="M0 2h16v12H0z"/>
+  <path fill="#b98a00" d="M0 2h16v1H0zM0 13h16v1H0zM0 2h1v12H0zM3 2h1v12H3zM6 2h1v12H6zM9 2h1v12H9zM12 2h1v12h-1zM15 2h1v12h-1z"/>
+</svg>

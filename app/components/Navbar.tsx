@@ -26,7 +26,7 @@ export default function Navbar() {
           <img
             src="/charlie-allen-logo.svg"
             alt=""
-            width={324}
+            width={292}
             height={52}
             className="h-9 w-auto sm:h-11"
           />

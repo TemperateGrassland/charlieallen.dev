@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { BOOKING_URL } from "../lib/site";
 
 export const metadata: Metadata = {
@@ -9,10 +10,14 @@ export const metadata: Metadata = {
 
 type Service = {
   name: string;
+  /** One-line summary, shown in bold under the name */
+  lead?: string;
   body: string[];
   whatYouGet: string[];
   /** Shown after the list */
   after?: string;
+  /** Link to a case study, shown after the list */
+  example?: { intro: string; label: string; href: string };
   price: string;
 };
 
@@ -32,17 +37,22 @@ const services: Service[] = [
   },
   {
     name: "Build + Deploy",
+    lead: "I build AI systems around the way you work.",
     body: [
-      "I make the tools to get the job done well. I work with the people who’ll use it, from the first sketch to the day it goes live.",
-      "You choose where it runs: on a machine in your office, or in the cloud. Some businesses need their information to stay in the building. Others don’t want a machine to look after. I’ll show you what each one costs, who runs it and what it sees.",
-      "In your office, a small computer running open models, on hardware you own. It won’t do everything the big tools do, so I’ll show you what it’s good at before you spend anything.",
-      "In the cloud, there’s no machine to buy or look after. It can run open models too, so your words don’t have to go to a big AI company.",
+      "Off-the-shelf tools are made for everyone, so you end up changing how you work to suit them. I do it the other way round. I spend time with the people who’ll use it, find out what’s slowing them down, and build something that fixes it.",
+      "It might be one small tool that saves everyone an hour a day, or a bigger system that runs on its own. Either way, I’ll keep it as simple as I can, because simple costs less to build and less to run.",
+      "When it’s ready, it can run on a computer in your office or in the cloud. I’ll explain what each one costs and where your information goes, and you choose.",
     ],
     whatYouGet: [
+      "Something built for you, and tested with the people who’ll use it",
       "A scope and price agreed before I start",
-      "Training and roll-out support",
-      "Set-up in your office or in the cloud, whichever suits you",
+      "Training and support while your team gets used to it",
     ],
+    example: {
+      intro: "See one I built earlier",
+      label: "the morning news round-up",
+      href: "/work/media-monitoring",
+    },
     price: "Fixed quote",
   },
   {
@@ -85,13 +95,22 @@ export default function Services() {
               <div className="flex-1">
                 <h2 className="text-2xl font-serif text-ink">{service.name}</h2>
 
+                {service.lead && (
+                  <p className="mt-4 text-lg font-semibold leading-relaxed text-ink">
+                    {service.lead}
+                  </p>
+                )}
+
                 <div className="mt-4 space-y-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
                   {service.body.map((paragraph) => (
                     <p key={paragraph.slice(0, 24)}>{paragraph}</p>
                   ))}
                 </div>
 
-                <ul className="mt-6 space-y-3">
+                <h3 className="mt-8 text-lg font-semibold text-ink">
+                  What you get
+                </h3>
+                <ul className="mt-4 space-y-3">
                   {service.whatYouGet.map((item) => (
                     <li
                       key={item}
@@ -106,6 +125,21 @@ export default function Services() {
                 {service.after && (
                   <p className="mt-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
                     {service.after}
+                  </p>
+                )}
+
+                {service.example && (
+                  <p className="mt-6 text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
+                    {service.example.intro}{" "}
+                    <span aria-hidden="true">→</span>{" "}
+                    <Link
+                      href={service.example.href}
+                      data-umami-event="Open case study"
+                      data-umami-event-location="services page"
+                      className="font-medium text-zinc-900 underline underline-offset-4 dark:text-zinc-50"
+                    >
+                      {service.example.label}
+                    </Link>
                   </p>
                 )}
 

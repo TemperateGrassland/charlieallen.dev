@@ -82,7 +82,7 @@ export default function Services() {
           What I do.
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-          I help people get the most out of AI. That starts with understanding what's not working now, what ideas you've got, and the safest way to make things better, not just faster.
+          I help people get the most out of AI. That starts with understanding what’s not working now, what ideas you’ve got, and the safest way to make things better, not just faster.
           There are three ways we can do that, depending on where you are.
         </p>
 

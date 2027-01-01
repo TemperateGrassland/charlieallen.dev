@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BOOKING_URL } from "../lib/site";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -158,18 +157,16 @@ export default function Services() {
             Not sure where to start?
           </h2>
           <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
-            Tell me what you're thinking and we'll go from there.
+            Tell me what you’re thinking and we’ll go from there.
           </p>
-          <a
-            href={BOOKING_URL}
-            data-umami-event="Book a chat"
+          <Link
+            href="/contact"
+            data-umami-event="Contact me"
             data-umami-event-location="services page"
-            target="_blank"
-            rel="noopener noreferrer"
             className="mt-8 btn-sketch"
           >
-            Book a free 30-minute chat
-          </a>
+            Let’s talk
+          </Link>
         </div>
       </div>
     </div>

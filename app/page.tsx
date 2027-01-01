@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { BOOKING_URL } from "./lib/site";
 import ProblemPicker, { type Problem } from "./components/ProblemPicker";
 import ProofSection from "./components/ProofSection";
 
@@ -125,16 +124,14 @@ export default function Home() {
           <ProblemPicker problems={problems} />
 
           <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
-            <a
-              href={BOOKING_URL}
-              data-umami-event="Book a chat"
+            <Link
+              href="/contact"
+              data-umami-event="Contact me"
               data-umami-event-location="home problem list"
-              target="_blank"
-              rel="noopener noreferrer"
               className="btn-sketch"
             >
-              Talk it through, free
-            </a>
+              Let’s talk it through
+            </Link>
             <Link href="/services" className="py-3 font-bold underline underline-offset-4">
               What’s involved?
             </Link>
@@ -157,8 +154,8 @@ export default function Home() {
           <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
             <h2 className={sectionHeading}>Who you’ll be working with</h2>
             <p className="text-xl">
-              Me, Charlie. I used to work with AI inside some of the world's biggest companies. 
-              Now I do it from a shipping container in Norwich, helping organisations work out where it'll actually make a difference, then building it with them.
+              Me, Charlie. I used to work with AI inside some of the world’s biggest companies. 
+              Now I do it from a shipping container in Norwich, helping organisations work out where it’ll actually make a difference, then building it with them.
             </p>
             <Link href="/about" className="py-2.5 font-bold underline underline-offset-4">
               Get to know me

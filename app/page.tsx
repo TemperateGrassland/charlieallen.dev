@@ -157,10 +157,8 @@ export default function Home() {
           <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
             <h2 className={sectionHeading}>Who you’ll be working with</h2>
             <p className="text-xl">
-              Me, Charlie. I’ve worked on this stuff inside some of the world’s
-              biggest companies. I’ve seen that it works best when every team can
-              use it and people stay in charge. Now I bring that to the places
-              where it can do the most good, from a shipping container in Norwich.
+              Me, Charlie. I used to work with AI inside some of the world's biggest companies. 
+              Now I do it from a shipping container in Norwich, helping organisations work out where it'll actually make a difference, then building it with them.
             </p>
             <Link href="/about" className="py-2.5 font-bold underline underline-offset-4">
               Get to know me

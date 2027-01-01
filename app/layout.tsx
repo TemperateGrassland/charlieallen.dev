@@ -50,9 +50,6 @@ export const metadata: Metadata = {
     siteName: "Charlie Allen",
     type: "website",
   },
-  icons: {
-    icon: "/favicon.ico",
-  },
 };
 
 export default function RootLayout({

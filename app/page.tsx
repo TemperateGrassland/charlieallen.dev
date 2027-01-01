@@ -2,7 +2,6 @@ import Link from "next/link";
 import { BOOKING_URL } from "./lib/site";
 import ProblemPicker, { type Problem } from "./components/ProblemPicker";
 import ProofSection from "./components/ProofSection";
-import ProfileVideo from "./components/ProfileVideo";
 
 const problems: Problem[] = [
   {
@@ -146,7 +145,15 @@ export default function Home() {
       {/* Who you'll be working with */}
       <section className="bg-lilac">
         <div className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-x-16 gap-y-10 px-6 py-24">
-          <ProfileVideo className="aspect-[3/4] w-full max-w-[360px] flex-none object-cover" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/profile-1.jpeg"
+            alt="Charlie Allen smiling, in a purple and blue patterned football shirt"
+            width={922}
+            height={1153}
+            loading="lazy"
+            className="aspect-[3/4] w-full max-w-[360px] flex-none object-cover"
+          />
           <div className="flex min-w-0 flex-[1_1_380px] flex-col items-start gap-5">
             <h2 className={sectionHeading}>Who you’ll be working with</h2>
             <p className="text-xl">

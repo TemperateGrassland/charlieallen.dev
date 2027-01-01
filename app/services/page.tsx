@@ -158,8 +158,7 @@ export default function Services() {
             Not sure where to start?
           </h2>
           <p className="mt-3 text-lg text-zinc-600 dark:text-zinc-400">
-            Start with Review + Plan. Book a free 30-minute chat and we’ll work
-            out whether it’s worth it.
+            Tell me what you're thinking and we'll go from there.
           </p>
           <a
             href={BOOKING_URL}

@@ -24,8 +24,9 @@ type Service = {
 const services: Service[] = [
   {
     name: "Review + Plan",
+    lead: "I spend time with you and your team.",
     body: [
-      "I spend time with you and your team, look at the tools you already use and find the jobs that eat your week. I want to put humans in the right place, not just in the loop: making sure it solves your problem and you know what the AI is doing, without having to tell it each time.",
+      "I review the tools you already use and find the jobs that eat your week. I want to put humans in the right place, not just in the loop: making sure it solves your problem and you know what the AI is doing, without having to tell it each time.",
       "Then we decide which tools your business should use, and agree how to use them without putting anyone’s information at risk. It takes one to two weeks, and you finish with a plan you can act on, with the costs and the savings worked out.",
     ],
     whatYouGet: [
@@ -57,8 +58,9 @@ const services: Service[] = [
   },
   {
     name: "Maintain + Improve",
+    lead: "I look after the tools I’ve built for you, and make them better once your team has used them.",
     body: [
-      "Going live isn’t the end of it. AI models get replaced, prices move and your work changes. On a retainer, I look after the tools I’ve built for you, and make them better once your team has used them for real.",
+      "Going live isn’t the end of it. AI models get replaced, prices move and your work changes.",
       "Small tweaks are included. If you want something bigger, I’ll write down what it involves and give you a quote before I start.",
     ],
     whatYouGet: [

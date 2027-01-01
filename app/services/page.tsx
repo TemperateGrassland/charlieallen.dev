@@ -20,7 +20,7 @@ const services: Service[] = [
   {
     name: "Review + Plan",
     body: [
-      "I spend time with you and your team, look at the tools you already use and find the jobs that eat your week. My job is to make sure AI does something useful, every day, without anyone worrying about it. I want to put humans in the right place, not just in the loop: making sure it solves your problem and you know what the AI is doing, without having to tell it each time.",
+      "I spend time with you and your team, look at the tools you already use and find the jobs that eat your week. I want to put humans in the right place, not just in the loop: making sure it solves your problem and you know what the AI is doing, without having to tell it each time.",
       "Then we decide which tools your business should use, and agree how to use them without putting anyone’s information at risk. It takes one to two weeks, and you finish with a plan you can act on, with the costs and the savings worked out.",
     ],
     whatYouGet: [
@@ -72,9 +72,8 @@ export default function Services() {
           What I do.
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-          Most businesses should start
-          with Review + Plan, because it tells you whether the rest is worth
-          doing.
+          I help people get the most out of AI. That starts with understanding what's not working now, what ideas you've got, and the safest way to make things better, not just faster.
+          There are three ways we can do that, depending on where you are.
         </p>
 
         <div className="mt-16 space-y-16">

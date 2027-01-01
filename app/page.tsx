@@ -108,8 +108,7 @@ export default function Home() {
       <section className="bg-container">
         <div className="mx-auto max-w-[1200px] px-6 py-22">
           <h2 className="max-w-[980px] font-serif text-[clamp(28px,3.6vw,44px)] leading-[1.2] text-pretty">
-            Getting AI to do something clever is the easy bit now. Getting it to
-            do something useful, every day, without anyone worrying about it, is
+            Getting AI to do something useful, every day, without anyone worrying about it, is
             the bit I help with.
           </h2>
         </div>
